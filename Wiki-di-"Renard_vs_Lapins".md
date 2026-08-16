@@ -12,7 +12,7 @@ Il progetto include:
 * Funzionalità Implementate
   -  
   * Partita su griglia 
-
+  ** La griglia è gestita dalla classe "Board", una matrice 8x8 contenente entità.
   * Movimento automatico degli agenti (Fox e Rabbits
   * Rilevamento fine partita
   * Sistema di visualizzazione grafica (Swing)
