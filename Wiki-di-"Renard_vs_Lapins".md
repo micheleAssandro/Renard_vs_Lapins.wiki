@@ -2,9 +2,17 @@ Benvenuto nella documentazione del progetto "Renard_vs_Lapins" (dal francese "Vo
 
 Il progetto "Renard vs Lapins" è un videogioco sviluppato in Java basato su una simulazione su griglia, in cui una volpe (Fox) interagisce con più conigli (Rabbits). Il gioco evolve automaticamente nel tempo attraverso step discreti, fino al raggiungimento di una condizione di terminazione.
 
+Il progetto include:
+  * GUI interattiva con Swing.
+  * Sistema di salvataggio/caricamento tramite JSON (nel dettaglio Gson).
+  * Menu Principale con interazione utente.
+  * Pannello di ricerca dei dati di un giocatore specifico.
+  * Architettura modulare e facilmente estendibile.
+
 * Funzionalità Implementate
   -  
-  * Simulazione su griglia (Board)
+  * Partita su griglia 
+
   * Movimento automatico degli agenti (Fox e Rabbits
   * Rilevamento fine partita
   * Sistema di visualizzazione grafica (Swing)
